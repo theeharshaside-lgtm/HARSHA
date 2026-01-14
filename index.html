@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday Varsha 🎂💖</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600&family=Quicksand:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- 🎵 Background Music (autoplay after user interaction) -->
+    <audio id="bg-music" loop>
+        <source src="assest/Insecurities - Vishnu Vijay.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- 🎊 Confetti Canvas -->
+    <canvas id="confetti"></canvas>
+
+    <!-- 🎈 Floating Balloons Container -->
+    <div id="balloons-container"></div>
+
+    <!-- ❤️ Floating Hearts -->
+    <div class="heart" style="left:15%">💖</div>
+    <div class="heart" style="left:50%">💗</div>
+    <div class="heart" style="left:80%">💞</div>
+
+    <!-- 💖 Main Birthday Card Section -->
+    <section class="card">
+
+        <!-- Varsha's Perfectly Round Image -->
+        <img src="assest/varsha.image.jpg" alt="Varsha" class="birthday-image">
+
+        <!-- ✨ Animated Heading (hidden initially) -->
+        <h1 id="animated-text" style="opacity:0; transform:scale(0.5);">
+            Happy 21st Birthday Varsha 🎂💖
+        </h1>
+
+        <!-- Birthday Date -->
+        <p class="date">15 January 2026</p>
+
+        <!-- 🎁 Surprise Button -->
+        <button id="surprise-btn">Click for Surprise 🎁</button>
+
+    </section>
+
+    <!-- 📸 Photo Gallery Section (hidden initially) -->
+    <section class="gallery hidden" id="gallery">
+        <h2>📸 Sweet Memories</h2>
+        <img src="assest/Screenshot_20251030-063249 (1).jpg" alt="Memory 1">
+        <img src="assest/1000179251.jpg" alt="Memory 2">
+        <img src="assest/Screenshot_20250802-125234.jpg" alt="Memory 3">
+    </section>
+
+    <!-- 🎥 Video Section (hidden initially) -->
+    <section class="video-section hidden" id="video-section">
+        <h2>🎥 Special Video</h2>
+        <video controls>
+            <source src="assest/Screen_Recording_20251206_114612.mp4" type="video/mp4">
+        </video>
+    </section>
+
+    <!-- 🎀 Decorative Birthday Background Elements -->
+    <div class="bg-decor">
+        <span>🎂</span>
+        <span>🎈</span>
+        <span>🎀</span>
+        <span>🐱</span>
+        <span>🧁</span>
+        <span>🎉</span>
+        <span>🐱🎀</span>
+    </div>
+
+    <!-- Main JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
